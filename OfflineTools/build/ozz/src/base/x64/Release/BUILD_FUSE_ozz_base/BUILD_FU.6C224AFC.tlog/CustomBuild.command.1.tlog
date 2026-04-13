@@ -1,0 +1,28 @@
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\A69885C42FE7A6896FFBFE17303245B3\OZZ_BASE.CC.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_base.cc" -Dozz_target_source_files="../../include/ozz/base/export.h ../../include/ozz/base/endianness.h ../../include/ozz/base/gtest_helper.h ../../include/ozz/base/memory/allocator.h ../../include/ozz/base/memory/unique_ptr.h memory/allocator.cc ../../include/ozz/base/platform.h ../../include/ozz/base/span.h platform.cc ../../include/ozz/base/log.h log.cc ../../include/ozz/base/containers/intrusive_list.h ../../include/ozz/base/containers/deque.h ../../include/ozz/base/containers/list.h ../../include/ozz/base/containers/map.h ../../include/ozz/base/containers/queue.h ../../include/ozz/base/containers/set.h ../../include/ozz/base/containers/stack.h ../../include/ozz/base/containers/string.h ../../include/ozz/base/containers/string_archive.h ../../include/ozz/base/containers/unordered_map.h ../../include/ozz/base/containers/unordered_set.h containers/string_archive.cc ../../include/ozz/base/containers/vector.h ../../include/ozz/base/containers/vector_archive.h ../../include/ozz/base/containers/std_allocator.h ../../include/ozz/base/encode/group_varint.h encode/group_varint.cc ../../include/ozz/base/io/archive.h io/archive.cc ../../include/ozz/base/io/archive_traits.h ../../include/ozz/base/io/stream.h io/stream.cc ../../include/ozz/base/maths/box.h maths/box.cc ../../include/ozz/base/maths/gtest_math_helper.h ../../include/ozz/base/maths/internal/simd_math_config.h ../../include/ozz/base/maths/internal/simd_math_ref-inl.h ../../include/ozz/base/maths/internal/simd_math_sse-inl.h ../../include/ozz/base/maths/math_ex.h ../../include/ozz/base/maths/math_constant.h ../../include/ozz/base/maths/quaternion.h ../../include/ozz/base/maths/rect.h ../../include/ozz/base/maths/simd_math.h maths/simd_math.cc ../../include/ozz/base/maths/simd_quaternion.h ../../include/ozz/base/maths/soa_float.h ../../include/ozz/base/maths/soa_quaternion.h ../../include/ozz/base/maths/soa_transform.h ../../include/ozz/base/maths/soa_float4x4.h ../../include/ozz/base/maths/transform.h ../../include/ozz/base/maths/vec_float.h ../../include/ozz/base/maths/math_archive.h maths/math_archive.cc ../../include/ozz/base/maths/soa_math_archive.h maths/soa_math_archive.cc ../../include/ozz/base/maths/simd_math_archive.h maths/simd_math_archive.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\06CEFE02277D39A0531DA5B536D844B5\BUILD_FUSE_OZZ_BASE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\OZZ-ANIMATION-0.16.0\SRC\BASE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

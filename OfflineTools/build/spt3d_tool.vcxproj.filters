@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\AssetImporter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\AssetExporter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\CommandLine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\OzzConverter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\src\ModelPack.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BEDD64B5-CE86-3208-8433-CEEF2C2A7A13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

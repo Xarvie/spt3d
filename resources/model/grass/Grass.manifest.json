@@ -1,0 +1,109 @@
+{
+  "files": {
+    "animations": [],
+    "meshes": [
+      "Grass_mesh0.mesh.bin"
+    ],
+    "textures": [
+      "Grass.png"
+    ]
+  },
+  "materials": [
+    {
+      "alphaCutoff": 0.5,
+      "alphaMode": "MASK",
+      "baseColorFactor": [
+        0.10877121239900589,
+        0.32606807351112366,
+        0.0,
+        1.0
+      ],
+      "doubleSided": true,
+      "metallicFactor": 0.0,
+      "name": "_MAT_Grass_tmp.001",
+      "roughnessFactor": 1.0,
+      "textures": {
+        "albedo": "Grass.png",
+        "emissive": null,
+        "metallicRoughness": null,
+        "normal": null,
+        "occlusion": null
+      }
+    },
+    {
+      "alphaCutoff": 0.5,
+      "alphaMode": "OPAQUE",
+      "baseColorFactor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "doubleSided": false,
+      "metallicFactor": 1.0,
+      "name": "",
+      "roughnessFactor": 1.0,
+      "textures": {
+        "albedo": null,
+        "emissive": null,
+        "metallicRoughness": null,
+        "normal": null,
+        "occlusion": null
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "attributes": [
+        "Position",
+        "Normal",
+        "UV0",
+        "Tangent",
+        "Color0"
+      ],
+      "boneCount": 0,
+      "file": "Grass_mesh0.mesh.bin",
+      "hasSkinning": false,
+      "hasTangents": true,
+      "indexCount": 24,
+      "material": 0,
+      "vertexCount": 16
+    }
+  ],
+  "metadata": {
+    "animationCount": 0,
+    "nodeCount": 1,
+    "totalIndices": 24,
+    "totalTriangles": 8,
+    "totalVertices": 16
+  },
+  "model": "Grass",
+  "nodes": [
+    {
+      "children": [],
+      "material": 0,
+      "mesh": 0,
+      "name": "Grass",
+      "transform": {
+        "r": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "t": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "source": "gltf",
+  "version": "1.0"
+}

@@ -1,0 +1,28 @@
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\A69885C42FE7A6896FFBFE17303245B3\OZZ_OPTIONS.CC.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_options.cc" -Dozz_target_source_files="../../include/ozz/options/export.h ../../include/ozz/options/options.h options.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/options" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\30E3EC09CF91CE0CE8CEC9187A0A0870\BUILD_FUSE_OZZ_OPTIONS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\OZZ-ANIMATION-0.16.0\SRC\OPTIONS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/options/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

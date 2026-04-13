@@ -1,0 +1,28 @@
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\A69885C42FE7A6896FFBFE17303245B3\OZZ_ANIMATION.CC.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_animation.cc" -Dozz_target_source_files="../../../include/ozz/animation/runtime/export.h ../../../include/ozz/animation/runtime/animation.h animation.cc animation_keyframe.h ../../../include/ozz/animation/runtime/animation_utils.h animation_utils.cc ../../../include/ozz/animation/runtime/blending_job.h blending_job.cc ../../../include/ozz/animation/runtime/ik_aim_job.h ik_aim_job.cc ../../../include/ozz/animation/runtime/ik_two_bone_job.h ik_two_bone_job.cc ../../../include/ozz/animation/runtime/local_to_model_job.h local_to_model_job.cc ../../../include/ozz/animation/runtime/motion_blending_job.h motion_blending_job.cc ../../../include/ozz/animation/runtime/sampling_job.h sampling_job.cc ../../../include/ozz/animation/runtime/skeleton.h skeleton.cc ../../../include/ozz/animation/runtime/skeleton_utils.h skeleton_utils.cc ../../../include/ozz/animation/runtime/track.h track.cc ../../../include/ozz/animation/runtime/track_sampling_job.h track_sampling_job.cc ../../../include/ozz/animation/runtime/track_triggering_job.h ../../../include/ozz/animation/runtime/track_triggering_job_trait.h track_triggering_job.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/runtime" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\4C5B7095EE4E3CAD96BAA2534BD8E5D1\BUILD_FUSE_OZZ_ANIMATION.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\OZZ-ANIMATION-0.16.0\SRC\ANIMATION\RUNTIME\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/runtime/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

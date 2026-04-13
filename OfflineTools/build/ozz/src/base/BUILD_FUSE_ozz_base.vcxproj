@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6C224AFC-C27C-3DDD-BA89-99A11AF147AD}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>BUILD_FUSE_ozz_base</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\CMakeFiles\a69885c42fe7a6896ffbfe17303245b3\ozz_base.cc.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating ../../src_fused/ozz_base.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_base.cc" -Dozz_target_source_files="../../include/ozz/base/export.h ../../include/ozz/base/endianness.h ../../include/ozz/base/gtest_helper.h ../../include/ozz/base/memory/allocator.h ../../include/ozz/base/memory/unique_ptr.h memory/allocator.cc ../../include/ozz/base/platform.h ../../include/ozz/base/span.h platform.cc ../../include/ozz/base/log.h log.cc ../../include/ozz/base/containers/intrusive_list.h ../../include/ozz/base/containers/deque.h ../../include/ozz/base/containers/list.h ../../include/ozz/base/containers/map.h ../../include/ozz/base/containers/queue.h ../../include/ozz/base/containers/set.h ../../include/ozz/base/containers/stack.h ../../include/ozz/base/containers/string.h ../../include/ozz/base/containers/string_archive.h ../../include/ozz/base/containers/unordered_map.h ../../include/ozz/base/containers/unordered_set.h containers/string_archive.cc ../../include/ozz/base/containers/vector.h ../../include/ozz/base/containers/vector_archive.h ../../include/ozz/base/containers/std_allocator.h ../../include/ozz/base/encode/group_varint.h encode/group_varint.cc ../../include/ozz/base/io/archive.h io/archive.cc ../../include/ozz/base/io/archive_traits.h ../../include/ozz/base/io/stream.h io/stream.cc ../../include/ozz/base/maths/box.h maths/box.cc ../../include/ozz/base/maths/gtest_math_helper.h ../../include/ozz/base/maths/internal/simd_math_config.h ../../include/ozz/base/maths/internal/simd_math_ref-inl.h ../../include/ozz/base/maths/internal/simd_math_sse-inl.h ../../include/ozz/base/maths/math_ex.h ../../include/ozz/base/maths/math_constant.h ../../include/ozz/base/maths/quaternion.h ../../include/ozz/base/maths/rect.h ../../include/ozz/base/maths/simd_math.h maths/simd_math.cc ../../include/ozz/base/maths/simd_quaternion.h ../../include/ozz/base/maths/soa_float.h ../../include/ozz/base/maths/soa_quaternion.h ../../include/ozz/base/maths/soa_transform.h ../../include/ozz/base/maths/soa_float4x4.h ../../include/ozz/base/maths/transform.h ../../include/ozz/base/maths/vec_float.h ../../include/ozz/base/maths/math_archive.h maths/math_archive.cc ../../include/ozz/base/maths/soa_math_archive.h maths/soa_math_archive.cc ../../include/ozz/base/maths/simd_math_archive.h maths/simd_math_archive.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\endianness.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\gtest_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\unique_ptr.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\memory\allocator.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\platform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\span.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\platform.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\log.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\log.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\intrusive_list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\deque.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\queue.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\stack.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\containers\string_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\std_allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\encode\group_varint.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\encode\group_varint.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive_traits.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\stream.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\stream.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\box.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\box.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\gtest_math_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_config.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_ref-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_sse-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_ex.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_constant.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\rect.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float4x4.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\vec_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\soa_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating ../../src_fused/ozz_base.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_base.cc" -Dozz_target_source_files="../../include/ozz/base/export.h ../../include/ozz/base/endianness.h ../../include/ozz/base/gtest_helper.h ../../include/ozz/base/memory/allocator.h ../../include/ozz/base/memory/unique_ptr.h memory/allocator.cc ../../include/ozz/base/platform.h ../../include/ozz/base/span.h platform.cc ../../include/ozz/base/log.h log.cc ../../include/ozz/base/containers/intrusive_list.h ../../include/ozz/base/containers/deque.h ../../include/ozz/base/containers/list.h ../../include/ozz/base/containers/map.h ../../include/ozz/base/containers/queue.h ../../include/ozz/base/containers/set.h ../../include/ozz/base/containers/stack.h ../../include/ozz/base/containers/string.h ../../include/ozz/base/containers/string_archive.h ../../include/ozz/base/containers/unordered_map.h ../../include/ozz/base/containers/unordered_set.h containers/string_archive.cc ../../include/ozz/base/containers/vector.h ../../include/ozz/base/containers/vector_archive.h ../../include/ozz/base/containers/std_allocator.h ../../include/ozz/base/encode/group_varint.h encode/group_varint.cc ../../include/ozz/base/io/archive.h io/archive.cc ../../include/ozz/base/io/archive_traits.h ../../include/ozz/base/io/stream.h io/stream.cc ../../include/ozz/base/maths/box.h maths/box.cc ../../include/ozz/base/maths/gtest_math_helper.h ../../include/ozz/base/maths/internal/simd_math_config.h ../../include/ozz/base/maths/internal/simd_math_ref-inl.h ../../include/ozz/base/maths/internal/simd_math_sse-inl.h ../../include/ozz/base/maths/math_ex.h ../../include/ozz/base/maths/math_constant.h ../../include/ozz/base/maths/quaternion.h ../../include/ozz/base/maths/rect.h ../../include/ozz/base/maths/simd_math.h maths/simd_math.cc ../../include/ozz/base/maths/simd_quaternion.h ../../include/ozz/base/maths/soa_float.h ../../include/ozz/base/maths/soa_quaternion.h ../../include/ozz/base/maths/soa_transform.h ../../include/ozz/base/maths/soa_float4x4.h ../../include/ozz/base/maths/transform.h ../../include/ozz/base/maths/vec_float.h ../../include/ozz/base/maths/math_archive.h maths/math_archive.cc ../../include/ozz/base/maths/soa_math_archive.h maths/soa_math_archive.cc ../../include/ozz/base/maths/simd_math_archive.h maths/simd_math_archive.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\endianness.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\gtest_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\unique_ptr.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\memory\allocator.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\platform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\span.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\platform.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\log.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\log.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\intrusive_list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\deque.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\queue.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\stack.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\containers\string_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\std_allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\encode\group_varint.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\encode\group_varint.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive_traits.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\stream.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\stream.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\box.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\box.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\gtest_math_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_config.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_ref-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_sse-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_ex.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_constant.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\rect.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float4x4.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\vec_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\soa_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating ../../src_fused/ozz_base.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_base.cc" -Dozz_target_source_files="../../include/ozz/base/export.h ../../include/ozz/base/endianness.h ../../include/ozz/base/gtest_helper.h ../../include/ozz/base/memory/allocator.h ../../include/ozz/base/memory/unique_ptr.h memory/allocator.cc ../../include/ozz/base/platform.h ../../include/ozz/base/span.h platform.cc ../../include/ozz/base/log.h log.cc ../../include/ozz/base/containers/intrusive_list.h ../../include/ozz/base/containers/deque.h ../../include/ozz/base/containers/list.h ../../include/ozz/base/containers/map.h ../../include/ozz/base/containers/queue.h ../../include/ozz/base/containers/set.h ../../include/ozz/base/containers/stack.h ../../include/ozz/base/containers/string.h ../../include/ozz/base/containers/string_archive.h ../../include/ozz/base/containers/unordered_map.h ../../include/ozz/base/containers/unordered_set.h containers/string_archive.cc ../../include/ozz/base/containers/vector.h ../../include/ozz/base/containers/vector_archive.h ../../include/ozz/base/containers/std_allocator.h ../../include/ozz/base/encode/group_varint.h encode/group_varint.cc ../../include/ozz/base/io/archive.h io/archive.cc ../../include/ozz/base/io/archive_traits.h ../../include/ozz/base/io/stream.h io/stream.cc ../../include/ozz/base/maths/box.h maths/box.cc ../../include/ozz/base/maths/gtest_math_helper.h ../../include/ozz/base/maths/internal/simd_math_config.h ../../include/ozz/base/maths/internal/simd_math_ref-inl.h ../../include/ozz/base/maths/internal/simd_math_sse-inl.h ../../include/ozz/base/maths/math_ex.h ../../include/ozz/base/maths/math_constant.h ../../include/ozz/base/maths/quaternion.h ../../include/ozz/base/maths/rect.h ../../include/ozz/base/maths/simd_math.h maths/simd_math.cc ../../include/ozz/base/maths/simd_quaternion.h ../../include/ozz/base/maths/soa_float.h ../../include/ozz/base/maths/soa_quaternion.h ../../include/ozz/base/maths/soa_transform.h ../../include/ozz/base/maths/soa_float4x4.h ../../include/ozz/base/maths/transform.h ../../include/ozz/base/maths/vec_float.h ../../include/ozz/base/maths/math_archive.h maths/math_archive.cc ../../include/ozz/base/maths/soa_math_archive.h maths/soa_math_archive.cc ../../include/ozz/base/maths/simd_math_archive.h maths/simd_math_archive.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\endianness.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\gtest_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\unique_ptr.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\memory\allocator.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\platform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\span.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\platform.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\log.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\log.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\intrusive_list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\deque.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\queue.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\stack.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\containers\string_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\std_allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\encode\group_varint.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\encode\group_varint.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive_traits.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\stream.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\stream.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\box.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\box.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\gtest_math_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_config.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_ref-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_sse-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_ex.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_constant.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\rect.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float4x4.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\vec_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\soa_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating ../../src_fused/ozz_base.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_base.cc" -Dozz_target_source_files="../../include/ozz/base/export.h ../../include/ozz/base/endianness.h ../../include/ozz/base/gtest_helper.h ../../include/ozz/base/memory/allocator.h ../../include/ozz/base/memory/unique_ptr.h memory/allocator.cc ../../include/ozz/base/platform.h ../../include/ozz/base/span.h platform.cc ../../include/ozz/base/log.h log.cc ../../include/ozz/base/containers/intrusive_list.h ../../include/ozz/base/containers/deque.h ../../include/ozz/base/containers/list.h ../../include/ozz/base/containers/map.h ../../include/ozz/base/containers/queue.h ../../include/ozz/base/containers/set.h ../../include/ozz/base/containers/stack.h ../../include/ozz/base/containers/string.h ../../include/ozz/base/containers/string_archive.h ../../include/ozz/base/containers/unordered_map.h ../../include/ozz/base/containers/unordered_set.h containers/string_archive.cc ../../include/ozz/base/containers/vector.h ../../include/ozz/base/containers/vector_archive.h ../../include/ozz/base/containers/std_allocator.h ../../include/ozz/base/encode/group_varint.h encode/group_varint.cc ../../include/ozz/base/io/archive.h io/archive.cc ../../include/ozz/base/io/archive_traits.h ../../include/ozz/base/io/stream.h io/stream.cc ../../include/ozz/base/maths/box.h maths/box.cc ../../include/ozz/base/maths/gtest_math_helper.h ../../include/ozz/base/maths/internal/simd_math_config.h ../../include/ozz/base/maths/internal/simd_math_ref-inl.h ../../include/ozz/base/maths/internal/simd_math_sse-inl.h ../../include/ozz/base/maths/math_ex.h ../../include/ozz/base/maths/math_constant.h ../../include/ozz/base/maths/quaternion.h ../../include/ozz/base/maths/rect.h ../../include/ozz/base/maths/simd_math.h maths/simd_math.cc ../../include/ozz/base/maths/simd_quaternion.h ../../include/ozz/base/maths/soa_float.h ../../include/ozz/base/maths/soa_quaternion.h ../../include/ozz/base/maths/soa_transform.h ../../include/ozz/base/maths/soa_float4x4.h ../../include/ozz/base/maths/transform.h ../../include/ozz/base/maths/vec_float.h ../../include/ozz/base/maths/math_archive.h maths/math_archive.cc ../../include/ozz/base/maths/soa_math_archive.h maths/soa_math_archive.cc ../../include/ozz/base/maths/simd_math_archive.h maths/simd_math_archive.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\endianness.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\gtest_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\memory\unique_ptr.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\memory\allocator.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\platform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\span.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\platform.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\log.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\log.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\intrusive_list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\deque.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\list.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\queue.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\stack.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\string_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_map.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\unordered_set.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\containers\string_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\vector_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\containers\std_allocator.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\encode\group_varint.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\encode\group_varint.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\archive_traits.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\io\stream.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\stream.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\box.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\box.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\gtest_math_helper.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_config.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_ref-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\internal\simd_math_sse-inl.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_ex.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_constant.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\rect.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_quaternion.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_float4x4.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\transform.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\vec_float.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\soa_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\soa_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\base\maths\simd_math_archive.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\CMakeFiles\06cefe02277d39a0531da5b536d844b5\BUILD_FUSE_ozz_base.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\BUILD_FUSE_ozz_base</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\BUILD_FUSE_ozz_base</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\BUILD_FUSE_ozz_base</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_base.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\BUILD_FUSE_ozz_base</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/base/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\CMakeFiles\BUILD_FUSE_ozz_base">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ZERO_CHECK.vcxproj">
+      <Project>{D98BD33B-DB35-353C-82CA-E2156BF00841}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

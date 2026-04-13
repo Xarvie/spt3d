@@ -1,0 +1,15 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.2/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.2/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CheckFunctionExists.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFile.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/CheckTypeSize.cmake
+C:/Program Files/CMake/share/cmake-4.2/Modules/WriteBasicConfigVersionFile.cmake
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/CMakeLists.txt
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/assimp.pc.in
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules/FindPkgMacros.cmake
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules/PrecompiledHeader.cmake
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules/assimp-plain-config.cmake.in
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/include/assimp/config.h.in
+C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/include/assimp/revision.h.in

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\CMakeFiles\1bc8c69615ec5117d497433b9d1d504d\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{252D81A1-BCAF-3847-B38A-B2F63F7AC32C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

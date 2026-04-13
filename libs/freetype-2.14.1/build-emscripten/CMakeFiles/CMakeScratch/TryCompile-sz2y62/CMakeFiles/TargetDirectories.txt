@@ -1,0 +1,3 @@
+C:/Users/ftp/WeChatProjects/spt3d/libs/freetype-2.14.1/build-emscripten/CMakeFiles/CMakeScratch/TryCompile-sz2y62/CMakeFiles/cmTC_d5336.dir
+C:/Users/ftp/WeChatProjects/spt3d/libs/freetype-2.14.1/build-emscripten/CMakeFiles/CMakeScratch/TryCompile-sz2y62/CMakeFiles/edit_cache.dir
+C:/Users/ftp/WeChatProjects/spt3d/libs/freetype-2.14.1/build-emscripten/CMakeFiles/CMakeScratch/TryCompile-sz2y62/CMakeFiles/rebuild_cache.dir

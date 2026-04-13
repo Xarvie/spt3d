@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E900E45C-B119-3ACE-814C-DCA790C41448}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>BUILD_FUSE_ozz_animation_offline</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\CMakeFiles\a69885c42fe7a6896ffbfe17303245b3\ozz_animation_offline.cc.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating ../../../src_fused/ozz_animation_offline.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_animation_offline.cc" -Dozz_target_source_files="../../../include/ozz/animation/offline/export.h decimate.h ../../../include/ozz/animation/offline/raw_animation.h raw_animation.cc raw_animation_archive.cc ../../../include/ozz/animation/offline/raw_animation_utils.h raw_animation_utils.cc ../../../include/ozz/animation/offline/animation_builder.h animation_builder.cc ../../../include/ozz/animation/offline/animation_optimizer.h animation_optimizer.cc ../../../include/ozz/animation/offline/additive_animation_builder.h additive_animation_builder.cc ../../../include/ozz/animation/offline/motion_extractor.h motion_extractor.cc ../../../include/ozz/animation/offline/raw_skeleton.h raw_skeleton.cc raw_skeleton_archive.cc ../../../include/ozz/animation/offline/skeleton_builder.h skeleton_builder.cc ../../../include/ozz/animation/offline/raw_track.h raw_track.cc ../../../include/ozz/animation/offline/raw_track_utils.h raw_track_utils.cc ../../../include/ozz/animation/offline/track_builder.h track_builder.cc ../../../include/ozz/animation/offline/track_optimizer.h track_optimizer.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\decimate.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\additive_animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\additive_animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\motion_extractor.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\motion_extractor.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_skeleton.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\skeleton_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\skeleton_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating ../../../src_fused/ozz_animation_offline.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_animation_offline.cc" -Dozz_target_source_files="../../../include/ozz/animation/offline/export.h decimate.h ../../../include/ozz/animation/offline/raw_animation.h raw_animation.cc raw_animation_archive.cc ../../../include/ozz/animation/offline/raw_animation_utils.h raw_animation_utils.cc ../../../include/ozz/animation/offline/animation_builder.h animation_builder.cc ../../../include/ozz/animation/offline/animation_optimizer.h animation_optimizer.cc ../../../include/ozz/animation/offline/additive_animation_builder.h additive_animation_builder.cc ../../../include/ozz/animation/offline/motion_extractor.h motion_extractor.cc ../../../include/ozz/animation/offline/raw_skeleton.h raw_skeleton.cc raw_skeleton_archive.cc ../../../include/ozz/animation/offline/skeleton_builder.h skeleton_builder.cc ../../../include/ozz/animation/offline/raw_track.h raw_track.cc ../../../include/ozz/animation/offline/raw_track_utils.h raw_track_utils.cc ../../../include/ozz/animation/offline/track_builder.h track_builder.cc ../../../include/ozz/animation/offline/track_optimizer.h track_optimizer.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\decimate.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\additive_animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\additive_animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\motion_extractor.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\motion_extractor.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_skeleton.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\skeleton_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\skeleton_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating ../../../src_fused/ozz_animation_offline.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_animation_offline.cc" -Dozz_target_source_files="../../../include/ozz/animation/offline/export.h decimate.h ../../../include/ozz/animation/offline/raw_animation.h raw_animation.cc raw_animation_archive.cc ../../../include/ozz/animation/offline/raw_animation_utils.h raw_animation_utils.cc ../../../include/ozz/animation/offline/animation_builder.h animation_builder.cc ../../../include/ozz/animation/offline/animation_optimizer.h animation_optimizer.cc ../../../include/ozz/animation/offline/additive_animation_builder.h additive_animation_builder.cc ../../../include/ozz/animation/offline/motion_extractor.h motion_extractor.cc ../../../include/ozz/animation/offline/raw_skeleton.h raw_skeleton.cc raw_skeleton_archive.cc ../../../include/ozz/animation/offline/skeleton_builder.h skeleton_builder.cc ../../../include/ozz/animation/offline/raw_track.h raw_track.cc ../../../include/ozz/animation/offline/raw_track_utils.h raw_track_utils.cc ../../../include/ozz/animation/offline/track_builder.h track_builder.cc ../../../include/ozz/animation/offline/track_optimizer.h track_optimizer.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\decimate.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\additive_animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\additive_animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\motion_extractor.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\motion_extractor.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_skeleton.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\skeleton_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\skeleton_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating ../../../src_fused/ozz_animation_offline.cc</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_animation_offline.cc" -Dozz_target_source_files="../../../include/ozz/animation/offline/export.h decimate.h ../../../include/ozz/animation/offline/raw_animation.h raw_animation.cc raw_animation_archive.cc ../../../include/ozz/animation/offline/raw_animation_utils.h raw_animation_utils.cc ../../../include/ozz/animation/offline/animation_builder.h animation_builder.cc ../../../include/ozz/animation/offline/animation_optimizer.h animation_optimizer.cc ../../../include/ozz/animation/offline/additive_animation_builder.h additive_animation_builder.cc ../../../include/ozz/animation/offline/motion_extractor.h motion_extractor.cc ../../../include/ozz/animation/offline/raw_skeleton.h raw_skeleton.cc raw_skeleton_archive.cc ../../../include/ozz/animation/offline/skeleton_builder.h skeleton_builder.cc ../../../include/ozz/animation/offline/raw_track.h raw_track.cc ../../../include/ozz/animation/offline/raw_track_utils.h raw_track_utils.cc ../../../include/ozz/animation/offline/track_builder.h track_builder.cc ../../../include/ozz/animation/offline/track_optimizer.h track_optimizer.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\export.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\decimate.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\additive_animation_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\additive_animation_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\motion_extractor.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\motion_extractor.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_skeleton.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\skeleton_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\skeleton_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track_utils.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track_utils.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_builder.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_builder.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_optimizer.h;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_optimizer.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\build-utils\cmake\fuse_target_script.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\CMakeFiles\ee062056232ebe1dd36581c539989f29\BUILD_FUSE_ozz_animation_offline.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\BUILD_FUSE_ozz_animation_offline</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\BUILD_FUSE_ozz_animation_offline</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\BUILD_FUSE_ozz_animation_offline</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src_fused\ozz_animation_offline.cc;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\BUILD_FUSE_ozz_animation_offline</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/animation/offline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\animation\offline\CMakeFiles\BUILD_FUSE_ozz_animation_offline">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ZERO_CHECK.vcxproj">
+      <Project>{D98BD33B-DB35-353C-82CA-E2156BF00841}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

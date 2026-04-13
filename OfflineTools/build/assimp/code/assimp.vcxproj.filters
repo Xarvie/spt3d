@@ -1,0 +1,1811 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Assimp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\CApi\CInterfaceIOWrapper.cpp">
+      <Filter>CApi</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Compression.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\BaseImporter.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\BaseProcess.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\PostStepRegistry.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\ImporterRegistry.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\DefaultIOStream.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\IOSystem.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\DefaultIOSystem.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\ZipArchiveIOSystem.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Importer.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\SGSpatialSort.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\VertexTriangleAdjacency.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\SpatialSort.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\SceneCombiner.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\ScenePreprocessor.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\SkeletonMeshBuilder.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\StandardShapes.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\TargetAnimation.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\RemoveComments.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Subdivision.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\scene.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Bitmap.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Version.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\CreateAnimMesh.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\simd.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\material.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\AssertHandler.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Exceptional.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Base64.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Geometry\GeometryUtils.cpp">
+      <Filter>Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\DefaultLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Exporter.cpp">
+      <Filter>Exporter</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\CApi\AssimpCExport.cpp">
+      <Filter>Exporter</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\CalcTangentsProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ComputeUVMappingProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ConvertToLHProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\EmbedTexturesProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindDegenerates.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindInstancesProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindInvalidDataProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FixNormalsStep.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\DropFaceNormalsProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenFaceNormalsProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenVertexNormalsProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\PretransformVertices.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ImproveCacheLocality.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\JoinVerticesProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\LimitBoneWeightsProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\RemoveRedundantMaterials.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\RemoveVCProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SortByPTypeProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SplitLargeMeshes.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\TextureTransform.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\TriangulateProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ValidateDataStructure.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\OptimizeGraph.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\OptimizeMeshes.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\DeboneProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ProcessHelper.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\MakeVerboseFormat.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ScaleProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ArmaturePopulate.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenBoundingBoxesProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SplitByBoneCountProcess.cpp">
+      <Filter>PostProcessing</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Material\MaterialSystem.cpp">
+      <Filter>MaterialSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STEPParser\STEPFileReader.cpp">
+      <Filter>STEPParser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STEPParser\STEPFileEncoding.cpp">
+      <Filter>STEPParser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTFCommon\glTFCommon.cpp">
+      <Filter>glTFCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter.cpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter_Geometry.cpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter_Material.cpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter_Postprocess.cpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3DS\3DSConverter.cpp">
+      <Filter>AssetLib\3DS</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3DS\3DSLoader.cpp">
+      <Filter>AssetLib\3DS</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AC\ACLoader.cpp">
+      <Filter>AssetLib\AC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\ASE\ASELoader.cpp">
+      <Filter>AssetLib\ASE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\ASE\ASEParser.cpp">
+      <Filter>AssetLib\ASE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Assbin\AssbinLoader.cpp">
+      <Filter>AssetLib\ASSBIN</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\B3D\B3DImporter.cpp">
+      <Filter>AssetLib\B3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\BVH\BVHLoader.cpp">
+      <Filter>AssetLib\BVH</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaHelper.cpp">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaLoader.cpp">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaParser.cpp">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\DXF\DXFLoader.cpp">
+      <Filter>AssetLib\DXF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\CSM\CSMLoader.cpp">
+      <Filter>AssetLib\CSM</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\HMP\HMPLoader.cpp">
+      <Filter>AssetLib\HMP</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRMeshLoader.cpp">
+      <Filter>AssetLib\IRRMESH</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRShared.cpp">
+      <Filter>AssetLib\IRRMESH</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IQM\IQMImporter.cpp">
+      <Filter>AssetLib\IQM</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRLoader.cpp">
+      <Filter>AssetLib\IRR</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOAnimation.cpp">
+      <Filter>AssetLib\LWO</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOBLoader.cpp">
+      <Filter>AssetLib\LWO</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOLoader.cpp">
+      <Filter>AssetLib\LWO</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOMaterial.cpp">
+      <Filter>AssetLib\LWO</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWS\LWSLoader.cpp">
+      <Filter>AssetLib\LWS</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD2\MD2Loader.cpp">
+      <Filter>AssetLib\MD2</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD3\MD3Loader.cpp">
+      <Filter>AssetLib\MD3</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD5\MD5Loader.cpp">
+      <Filter>AssetLib\MD5</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD5\MD5Parser.cpp">
+      <Filter>AssetLib\MD5</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDC\MDCLoader.cpp">
+      <Filter>AssetLib\MDC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\MDLLoader.cpp">
+      <Filter>AssetLib\MDL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\MDLMaterialLoader.cpp">
+      <Filter>AssetLib\MDL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1MDLLoader.cpp">
+      <Filter>AssetLib\MDL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\UniqueNameGenerator.cpp">
+      <Filter>AssetLib\MDL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\NFF\NFFLoader.cpp">
+      <Filter>AssetLib\NFF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\NDO\NDOLoader.cpp">
+      <Filter>AssetLib\NDO</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\OFF\OFFLoader.cpp">
+      <Filter>AssetLib\OFF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileImporter.cpp">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileMtlImporter.cpp">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileParser.cpp">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreImporter.cpp">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreStructs.cpp">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreBinarySerializer.cpp">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreXmlSerializer.cpp">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreMaterial.cpp">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\OpenGEX\OpenGEXImporter.cpp">
+      <Filter>AssetLib\OPENGEX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ply\PlyLoader.cpp">
+      <Filter>AssetLib\PLY</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ply\PlyParser.cpp">
+      <Filter>AssetLib\PLY</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MS3D\MS3DLoader.cpp">
+      <Filter>AssetLib\MS3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\COB\COBLoader.cpp">
+      <Filter>AssetLib\COB</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderLoader.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderDNA.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderScene.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderModifier.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderBMesh.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderTessellator.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderCustomData.cpp">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCLoader.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCReaderGen1_2x3.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCReaderGen2_2x3.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCUtil.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCGeometry.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCMaterial.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCProfile.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCCurve.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCBoolean.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCOpenings.cpp">
+      <Filter>AssetLib\IFC</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\XGL\XGLLoader.cpp">
+      <Filter>AssetLib\XGL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXImporter.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXParser.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXTokenizer.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXConverter.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXDocument.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXProperties.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXMeshGeometry.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXMaterial.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXModel.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXAnimation.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXNodeAttribute.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXDeformer.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXBinaryTokenizer.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXDocumentUtil.cpp">
+      <Filter>AssetLib\FBX</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3D\Q3DLoader.cpp">
+      <Filter>AssetLib\Q3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3BSP\Q3BSPFileParser.cpp">
+      <Filter>AssetLib\Q3BSP</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3BSP\Q3BSPFileImporter.cpp">
+      <Filter>AssetLib\Q3BSP</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Raw\RawLoader.cpp">
+      <Filter>AssetLib\RAW</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\SIB\SIBImporter.cpp">
+      <Filter>AssetLib\SIB</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\SMD\SMDLoader.cpp">
+      <Filter>AssetLib\SMD</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STL\STLLoader.cpp">
+      <Filter>AssetLib\STL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Terragen\TerragenLoader.cpp">
+      <Filter>AssetLib\TERRAGEN</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Unreal\UnrealLoader.cpp">
+      <Filter>AssetLib\3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X\XFileImporter.cpp">
+      <Filter>AssetLib\X</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X\XFileParser.cpp">
+      <Filter>AssetLib\X</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Geometry2D.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Geometry3D.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Group.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Light.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Metadata.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Networking.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Postprocess.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Rendering.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Shape.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Texturing.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DGeoHelper.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DXmlHelper.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\VRML\VrmlConverter.cpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFImporter.cpp">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2Importer.cpp">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\XmlSerializer.cpp">
+      <Filter>AssetLib\3MF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\D3MFImporter.cpp">
+      <Filter>AssetLib\3MF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\D3MFOpcPackage.cpp">
+      <Filter>AssetLib\3MF</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDImporter.cpp">
+      <Filter>AssetLib\MMD</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDPmxParser.cpp">
+      <Filter>AssetLib\MMD</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXUtil.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\unzip\ioapi.c">
+      <Filter>Contrib\unzip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\unzip\unzip.c">
+      <Filter>Contrib\unzip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\common\shapes.cc">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\advancing_front.cc">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\cdt.cc">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\sweep.cc">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\sweep_context.cc">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\clipper\clipper.cpp">
+      <Filter>Contrib\Clipper</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\OpenDDLParser.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\DDLNode.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\OpenDDLCommon.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\OpenDDLExport.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\Value.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\code\OpenDDLStream.cpp">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcArithmeticCodec.cpp">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDynamicVectorDecoder.cpp">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDynamicVectorEncoder.cpp">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTools.cpp">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleFans.cpp">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\pugixml\src\pugixml.cpp">
+      <Filter>Contrib\Pugixml</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\CApi\CInterfaceIOWrapper.h">
+      <Filter>CApi</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\StbCommon.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Compression.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\BaseProcess.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Importer.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\ScenePrivate.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\DefaultProgressHandler.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\PolyTools.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Maybe.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\IFF.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\VertexTriangleAdjacency.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\ScenePreprocessor.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\StackAllocator.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\StackAllocator.inl">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\TargetAnimation.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\simd.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Geometry\GeometryUtils.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\DefaultLogger.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\LogStream.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Logger.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\NullLogger.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\Win32DebugLogStream.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\FileLogStream.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Common\StdOStreamLogStream.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\BlobIOSystem.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\CalcTangentsProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ComputeUVMappingProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ConvertToLHProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\EmbedTexturesProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindDegenerates.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindInstancesProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FindInvalidDataProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\FixNormalsStep.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\DropFaceNormalsProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenFaceNormalsProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenVertexNormalsProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\PretransformVertices.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ImproveCacheLocality.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\JoinVerticesProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\LimitBoneWeightsProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\RemoveRedundantMaterials.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\RemoveVCProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SortByPTypeProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SplitLargeMeshes.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\TextureTransform.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\TriangulateProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ValidateDataStructure.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\OptimizeGraph.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\OptimizeMeshes.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\DeboneProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ProcessHelper.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\MakeVerboseFormat.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ScaleProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\ArmaturePopulate.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\GenBoundingBoxesProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\PostProcessing\SplitByBoneCountProcess.h">
+      <Filter>PostProcessing</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\Material\MaterialSystem.h">
+      <Filter>MaterialSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STEPParser\STEPFileReader.h">
+      <Filter>STEPParser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STEPParser\STEPFileEncoding.h">
+      <Filter>STEPParser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTFCommon\glTFCommon.h">
+      <Filter>glTFCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter.hpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AMF\AMFImporter_Node.hpp">
+      <Filter>AssetLib\AMF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3DS\3DSHelper.h">
+      <Filter>AssetLib\3DS</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3DS\3DSLoader.h">
+      <Filter>AssetLib\3DS</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\AC\ACLoader.h">
+      <Filter>AssetLib\AC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\ASE\ASELoader.h">
+      <Filter>AssetLib\ASE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\ASE\ASEParser.h">
+      <Filter>AssetLib\ASE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Assbin\AssbinLoader.h">
+      <Filter>AssetLib\ASSBIN</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\B3D\B3DImporter.h">
+      <Filter>AssetLib\B3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\BVH\BVHLoader.h">
+      <Filter>AssetLib\BVH</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaHelper.h">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaLoader.h">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Collada\ColladaParser.h">
+      <Filter>AssetLib\COLLADA</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\DXF\DXFLoader.h">
+      <Filter>AssetLib\DXF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\DXF\DXFHelper.h">
+      <Filter>AssetLib\DXF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\CSM\CSMLoader.h">
+      <Filter>AssetLib\CSM</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\HMP\HMPFileData.h">
+      <Filter>AssetLib\HMP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\HMP\HMPLoader.h">
+      <Filter>AssetLib\HMP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\HMP\HalfLifeFileData.h">
+      <Filter>AssetLib\HMP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRMeshLoader.h">
+      <Filter>AssetLib\IRRMESH</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRShared.h">
+      <Filter>AssetLib\IRRMESH</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IQM\iqm.h">
+      <Filter>AssetLib\IQM</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IQM\IQMImporter.h">
+      <Filter>AssetLib\IQM</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Irr\IRRLoader.h">
+      <Filter>AssetLib\IRR</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOAnimation.h">
+      <Filter>AssetLib\LWO</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOFileData.h">
+      <Filter>AssetLib\LWO</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWO\LWOLoader.h">
+      <Filter>AssetLib\LWO</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\LWS\LWSLoader.h">
+      <Filter>AssetLib\LWS</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD2\MD2FileData.h">
+      <Filter>AssetLib\MD2</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD2\MD2Loader.h">
+      <Filter>AssetLib\MD2</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD2\MD2NormalTable.h">
+      <Filter>AssetLib\MD2</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD3\MD3FileData.h">
+      <Filter>AssetLib\MD3</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD3\MD3Loader.h">
+      <Filter>AssetLib\MD3</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD5\MD5Loader.h">
+      <Filter>AssetLib\MD5</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MD5\MD5Parser.h">
+      <Filter>AssetLib\MD5</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDC\MDCFileData.h">
+      <Filter>AssetLib\MDC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDC\MDCLoader.h">
+      <Filter>AssetLib\MDC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDC\MDCNormalTable.h">
+      <Filter>AssetLib\MDC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\MDLDefaultColorMap.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\MDLFileData.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\MDLLoader.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HalfLifeMDLBaseHeader.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1DataBuffer.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1FileData.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1MDLLoader.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1ImportDefinitions.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1ImportSettings.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\HL1MeshTrivert.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\LogFunctions.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MDL\HalfLife\UniqueNameGenerator.h">
+      <Filter>AssetLib\MDL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\NFF\NFFLoader.h">
+      <Filter>AssetLib\NFF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\NDO\NDOLoader.h">
+      <Filter>AssetLib\NDO</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\OFF\OFFLoader.h">
+      <Filter>AssetLib\OFF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileData.h">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileImporter.h">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileMtlImporter.h">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjFileParser.h">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Obj\ObjTools.h">
+      <Filter>AssetLib\OBJ</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreImporter.h">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreStructs.h">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreParsingUtils.h">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreBinarySerializer.h">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ogre\OgreXmlSerializer.h">
+      <Filter>AssetLib\OGRE</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\OpenGEX\OpenGEXImporter.h">
+      <Filter>AssetLib\OPENGEX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\OpenGEX\OpenGEXStructs.h">
+      <Filter>AssetLib\OPENGEX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ply\PlyLoader.h">
+      <Filter>AssetLib\PLY</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Ply\PlyParser.h">
+      <Filter>AssetLib\PLY</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MS3D\MS3DLoader.h">
+      <Filter>AssetLib\MS3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\COB\COBLoader.h">
+      <Filter>AssetLib\COB</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\COB\COBScene.h">
+      <Filter>AssetLib\COB</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderLoader.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderDNA.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderDNA.inl">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderScene.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderSceneGen.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderIntermediate.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderModifier.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderBMesh.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderTessellator.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Blender\BlenderCustomData.h">
+      <Filter>AssetLib\BLEND</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCLoader.h">
+      <Filter>AssetLib\IFC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCReaderGen_2x3.h">
+      <Filter>AssetLib\IFC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\IFC\IFCUtil.h">
+      <Filter>AssetLib\IFC</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\XGL\XGLLoader.h">
+      <Filter>AssetLib\XGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXCompileConfig.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXImporter.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXParser.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXTokenizer.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXImportSettings.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXConverter.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXDocument.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXProperties.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXMeshGeometry.h">
+      <Filter>AssetLib\FBX</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3D\Q3DLoader.h">
+      <Filter>AssetLib\Q3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3BSP\Q3BSPFileData.h">
+      <Filter>AssetLib\Q3BSP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3BSP\Q3BSPFileParser.h">
+      <Filter>AssetLib\Q3BSP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Q3BSP\Q3BSPFileImporter.h">
+      <Filter>AssetLib\Q3BSP</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Raw\RawLoader.h">
+      <Filter>AssetLib\RAW</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\SIB\SIBImporter.h">
+      <Filter>AssetLib\SIB</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\SMD\SMDLoader.h">
+      <Filter>AssetLib\SMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\STL\STLLoader.h">
+      <Filter>AssetLib\STL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Terragen\TerragenLoader.h">
+      <Filter>AssetLib\TERRAGEN</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\Unreal\UnrealLoader.h">
+      <Filter>AssetLib\3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X\XFileHelper.h">
+      <Filter>AssetLib\X</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X\XFileImporter.h">
+      <Filter>AssetLib\X</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X\XFileParser.h">
+      <Filter>AssetLib\X</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter.hpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Macro.hpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DImporter_Node.hpp">
+      <Filter>AssetLib\X3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DGeoHelper.h">
+      <Filter>AssetLib\X3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\X3D\X3DXmlHelper.h">
+      <Filter>AssetLib\X3D</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFAsset.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFAsset.inl">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFAssetWriter.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFAssetWriter.inl">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF\glTFImporter.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2Asset.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2Asset.inl">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2AssetWriter.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2AssetWriter.inl">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\glTF2\glTF2Importer.h">
+      <Filter>AssetLib\GLTF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\3MFTypes.h">
+      <Filter>AssetLib\3MF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\XmlSerializer.h">
+      <Filter>AssetLib\3MF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\D3MFImporter.h">
+      <Filter>AssetLib\3MF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\D3MFOpcPackage.h">
+      <Filter>AssetLib\3MF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\3MF\3MFXmlTags.h">
+      <Filter>AssetLib\3MF</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDCpp14.h">
+      <Filter>AssetLib\MMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDImporter.h">
+      <Filter>AssetLib\MMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDPmdParser.h">
+      <Filter>AssetLib\MMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDPmxParser.h">
+      <Filter>AssetLib\MMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\MMD\MMDVmdParser.h">
+      <Filter>AssetLib\MMD</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXUtil.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\AssetLib\FBX\FBXCommon.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\unzip\crypt.h">
+      <Filter>Contrib\unzip</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\unzip\ioapi.h">
+      <Filter>Contrib\unzip</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\unzip\unzip.h">
+      <Filter>Contrib\unzip</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\common\shapes.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\common\utils.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\advancing_front.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\cdt.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\sweep.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\poly2tri\poly2tri\sweep\sweep_context.h">
+      <Filter>Contrib\Poly2Tri</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\clipper\clipper.hpp">
+      <Filter>Contrib\Clipper</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\OpenDDLParser.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\OpenDDLParserUtils.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\OpenDDLCommon.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\OpenDDLExport.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\OpenDDLStream.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\DDLNode.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\openddlparser\include\openddlparser\Value.h">
+      <Filter>Contrib\openddl_parser</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcAdjacencyInfo.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcArithmeticCodec.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcBinaryStream.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcCommon.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDVEncodeParams.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDynamicVectorDecoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDynamicVectorEncoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcDynamicVector.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcFIFO.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcIndexedFaceSet.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcIndexedFaceSet.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcSC3DMCDecoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcSC3DMCDecoder.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcSC3DMCEncodeParams.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcSC3DMCEncoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcSC3DMCEncoder.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTimer.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleFans.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleListDecoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleListDecoder.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleListEncoder.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcTriangleListEncoder.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcVector.h">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\Open3DGC\o3dgcVector.inl">
+      <Filter>Contrib\open3dgc</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\pugixml\src\pugiconfig.hpp">
+      <Filter>Contrib\Pugixml</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\pugixml\src\pugixml.hpp">
+      <Filter>Contrib\Pugixml</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\contrib\stb\stb_image.h">
+      <Filter>Contrib\stb</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\anim.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\aabb.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ai_assert.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\camera.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\color4.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\color4.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\assimp\include\assimp\config.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ColladaMetaData.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\commonMetaData.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\defs.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\cfileio.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\light.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\material.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\material.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\matrix3x3.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\matrix3x3.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\matrix4x4.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\matrix4x4.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\mesh.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ObjMaterial.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\pbrmaterial.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\GltfMaterial.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\postprocess.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\quaternion.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\quaternion.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\scene.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\metadata.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\texture.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\types.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\vector2.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\vector2.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\vector3.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\vector3.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\version.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\cimport.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\AssertHandler.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\importerdesc.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Importer.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ProgressHandler.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\IOStream.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\IOSystem.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\cexport.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Exporter.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\DefaultIOStream.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\DefaultIOSystem.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ZipArchiveIOSystem.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SceneCombiner.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\fast_atof.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\qnan.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\BaseImporter.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Hash.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\MemoryIOWrapper.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ParsingUtils.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\StreamReader.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\StreamWriter.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\StringComparison.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\StringUtils.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SGSpatialSort.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\GenericProperty.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SpatialSort.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SkeletonMeshBuilder.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SmallVector.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SmoothingGroups.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\SmoothingGroups.inl">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\StandardShapes.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\RemoveComments.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Subdivision.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Vertex.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\LineSplitter.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\TinyFormatter.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Profiler.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\LogAux.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Bitmap.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\XMLTools.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\IOStreamBuffer.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\CreateAnimMesh.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\XmlParser.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\MathFunctions.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Exceptional.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\ByteSwapper.h">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Base64.hpp">
+      <Filter>include\assimp</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Compiler\pushpack1.h">
+      <Filter>Compiler</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Compiler\poppack1.h">
+      <Filter>Compiler</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\include\assimp\Compiler\pstdint.h">
+      <Filter>Compiler</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\assimp-6.0.4\code\res\assimp.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="AssetLib">
+      <UniqueIdentifier>{2260D6BA-4C55-37B7-AB4A-C0965457F7B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\3D">
+      <UniqueIdentifier>{E2E95AAC-90ED-3FFE-B88D-644F10A3292F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\3DS">
+      <UniqueIdentifier>{95DAE8D1-32C9-3A63-8413-FA9ED5556BB2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\3MF">
+      <UniqueIdentifier>{EE284544-1F36-31A4-9562-95ED2DEF2041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\AC">
+      <UniqueIdentifier>{D679E2E9-B62B-3A3B-BC05-21F657D2AE0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\AMF">
+      <UniqueIdentifier>{B99E082B-4B52-3910-9580-15D46A7C39A4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\ASE">
+      <UniqueIdentifier>{73269E6B-0A2B-3CA1-9ABA-A6776D622770}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\ASSBIN">
+      <UniqueIdentifier>{BA5D7971-7383-3EEC-83D8-2DB676B36384}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\B3D">
+      <UniqueIdentifier>{4BA1555E-5305-323E-A66F-51D88F6820CF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\BLEND">
+      <UniqueIdentifier>{7D9F2D24-F1D2-3C28-8983-E04DB735686C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\BVH">
+      <UniqueIdentifier>{A86204EF-62C7-3C7D-BCEF-A6BCEF2D24F4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\COB">
+      <UniqueIdentifier>{FEF49CE4-4FCA-3AE0-95C6-3B554DA8A95D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\COLLADA">
+      <UniqueIdentifier>{A540B9A6-AB34-33E5-BF04-7800AA9ACD72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\CSM">
+      <UniqueIdentifier>{17776D5F-8A19-3BDE-A81B-49152FFBFBA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\DXF">
+      <UniqueIdentifier>{28E295FA-D9F6-3ED1-AA02-E802EB10F9E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\FBX">
+      <UniqueIdentifier>{72733229-953D-3152-91F6-D9C9A2C3663C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\GLTF">
+      <UniqueIdentifier>{66D8A41D-EE6E-3DE1-8D3B-4E67D925E2D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\HMP">
+      <UniqueIdentifier>{994BF5D1-788F-381D-94A1-596FA403848E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\IFC">
+      <UniqueIdentifier>{26EEE929-756F-3AB6-9C7B-4D58F70FF71A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\IQM">
+      <UniqueIdentifier>{4268C961-E6CF-3D16-BAD3-1F61F81BDDFC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\IRR">
+      <UniqueIdentifier>{7826FB0D-B99F-3998-B715-74E508CE5381}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\IRRMESH">
+      <UniqueIdentifier>{8147DD88-18F0-31D9-A267-BE27C6AF9583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\LWO">
+      <UniqueIdentifier>{21EF1E43-834F-3EF7-B622-263116EC7762}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\LWS">
+      <UniqueIdentifier>{4BDBC861-CE61-3058-ABE8-EC686EFDD6A2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MD2">
+      <UniqueIdentifier>{61C75335-57D3-3762-AAF6-0B6F2A096D92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MD3">
+      <UniqueIdentifier>{BA9867A9-DEB0-34D8-ABFE-B4962318E38D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MD5">
+      <UniqueIdentifier>{00DFAD63-B37B-3507-9165-1C53A2FF4660}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MDC">
+      <UniqueIdentifier>{4FFCCF34-7E3E-31AB-A8EF-A97B0837E506}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MDL">
+      <UniqueIdentifier>{F141FBC6-C3F5-3BC1-9D52-1626D5EF2AA5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MMD">
+      <UniqueIdentifier>{71152878-05E6-316C-9CF1-EB4BF47A4F93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\MS3D">
+      <UniqueIdentifier>{F2D5A1B1-F242-3211-A789-3ACD4B4D2CFC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\NDO">
+      <UniqueIdentifier>{F11F11F9-8A5B-33D9-9F3E-EEC17A933D9A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\NFF">
+      <UniqueIdentifier>{8B2B383D-2A35-3128-8987-337A64F83343}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\OBJ">
+      <UniqueIdentifier>{0C4CC396-87BF-35D7-A158-05D2E7DEFBB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\OFF">
+      <UniqueIdentifier>{6A7A0865-5C58-30CF-97FC-F2B13078CD8F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\OGRE">
+      <UniqueIdentifier>{6ACD2798-3C0A-3A98-83F1-B3ADEB40F727}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\OPENGEX">
+      <UniqueIdentifier>{2B74D43F-9F57-380A-9A36-02860737AD73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\PLY">
+      <UniqueIdentifier>{948B6731-684F-3470-A57E-5AE748E8176C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\Q3BSP">
+      <UniqueIdentifier>{8D7371BE-502A-331A-AB0C-66956019689E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\Q3D">
+      <UniqueIdentifier>{7BB386A4-5AD2-36DC-B668-17F8003B7C72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\RAW">
+      <UniqueIdentifier>{9F5C2737-4F08-37F3-BCAA-AA3F65B6854B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\SIB">
+      <UniqueIdentifier>{0147816A-D3EA-399E-AE9C-CCB5B7C25AC1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\SMD">
+      <UniqueIdentifier>{A083A3CA-B129-34C4-A514-54692FC7CA7E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\STL">
+      <UniqueIdentifier>{759BE478-45E8-317B-88B9-FB544BCB422B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\TERRAGEN">
+      <UniqueIdentifier>{B87D7175-5B9E-3C2F-9D3C-8FFBA43ACF25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\X">
+      <UniqueIdentifier>{1AEB5587-C8B1-32B9-A327-D11DCD3D2A53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\X3D">
+      <UniqueIdentifier>{D6F8C2F6-CFCC-3669-95F7-EA75858F0431}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetLib\XGL">
+      <UniqueIdentifier>{DF30D4CD-017E-34B4-B865-994A21CA6EEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CApi">
+      <UniqueIdentifier>{406C92B3-727C-395D-8DA1-ABCA534708DC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{0E6E43F5-B48B-3D91-ABD6-E95557E043E6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Compiler">
+      <UniqueIdentifier>{8483DBBE-D252-3937-8020-E7522B16972D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib">
+      <UniqueIdentifier>{50E340A7-4C9F-3D86-AA23-39BCB639FC80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\Clipper">
+      <UniqueIdentifier>{F01D0DBE-D2F2-3D39-B8B8-87AE9C1FB9A7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\Poly2Tri">
+      <UniqueIdentifier>{562F049A-087D-31F6-BB9C-CDE4015D13FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\Pugixml">
+      <UniqueIdentifier>{F0B18011-C31E-3BA5-AA33-90B2FCCCCB6B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\open3dgc">
+      <UniqueIdentifier>{9F71B92C-F39E-3DFF-9CE0-90D9BE41187F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\openddl_parser">
+      <UniqueIdentifier>{8C8F388F-946A-389C-8539-3D946D59F5D8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\stb">
+      <UniqueIdentifier>{9E611B75-4712-347D-9B2C-D8E847C84D94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contrib\unzip">
+      <UniqueIdentifier>{816A8973-68A8-39CF-9D12-FF14355FCE0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Exporter">
+      <UniqueIdentifier>{EEF70126-0A2C-34D2-A994-B544243C5255}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometry">
+      <UniqueIdentifier>{DBA9B405-E09F-38A2-B76F-ACCDC2989269}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9A85371A-26E7-3DDC-B138-2143C88377F0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logging">
+      <UniqueIdentifier>{82B1BC0C-ADEE-30D2-8D0E-66150DED15DA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MaterialSystem">
+      <UniqueIdentifier>{D8B34B47-CFD5-3F0E-ABFF-07E69C5852C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PostProcessing">
+      <UniqueIdentifier>{94BFD5FD-481A-3184-B8D8-257FA193AE24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STEPParser">
+      <UniqueIdentifier>{7A290C01-5A8C-366C-A951-C8CE678758A4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BEDD64B5-CE86-3208-8433-CEEF2C2A7A13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="glTFCommon">
+      <UniqueIdentifier>{94D67293-7EEB-3E6D-94DB-A5B99D4EC08C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{AE1E9623-E587-37E9-9338-10995DE14F59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\assimp">
+      <UniqueIdentifier>{497A2DC1-C860-39FE-A938-B98A244FF080}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

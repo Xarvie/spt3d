@@ -1,0 +1,28 @@
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\A69885C42FE7A6896FFBFE17303245B3\OZZ_GEOMETRY.CC.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dozz_fuse_output_file="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src_fused/ozz_geometry.cc" -Dozz_target_source_files="../../../include/ozz/geometry/runtime/export.h ../../../include/ozz/geometry/runtime/skinning_job.h skinning_job.cc" -Dozz_fuse_target_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/src/geometry/runtime" -Dozz_fuse_src_dir="C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0" -P C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/ozz-animation-0.16.0/build-utils/cmake/fuse_target_script.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\BUILD\CMAKEFILES\56AB93716ED85B9C4E23F3EAAA0A24F9\BUILD_FUSE_OZZ_GEOMETRY.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\FTP\DESKTOP\GE\SPT3D\OFFLINETOOLS\OZZ-ANIMATION-0.16.0\SRC\GEOMETRY\RUNTIME\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ftp/Desktop/GE/spt3d/OfflineTools -BC:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build --check-stamp-file C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/geometry/runtime/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

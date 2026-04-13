@@ -1,0 +1,22 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/assimp/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/assimp/contrib/zlib/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/assimp/code/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/base/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/options/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/runtime/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/tools/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/fbx/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/animation/offline/gltf/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/geometry/cmake_install.cmake",
+		"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ozz/src/geometry/runtime/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

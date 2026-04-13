@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\options\options.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\options\export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\options\options.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\options\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9A85371A-26E7-3DDC-B138-2143C88377F0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BEDD64B5-CE86-3208-8433-CEEF2C2A7A13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

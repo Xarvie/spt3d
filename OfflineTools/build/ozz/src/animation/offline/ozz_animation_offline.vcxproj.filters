@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_archive.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_animation_utils.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_builder.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\animation_optimizer.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\additive_animation_builder.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\motion_extractor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_skeleton_archive.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\skeleton_builder.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\raw_track_utils.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_builder.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\track_optimizer.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\decimate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_animation_utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_builder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\animation_optimizer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\additive_animation_builder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\motion_extractor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_skeleton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\skeleton_builder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\raw_track_utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_builder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\include\ozz\animation\offline\track_optimizer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\animation\offline\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9A85371A-26E7-3DDC-B138-2143C88377F0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BEDD64B5-CE86-3208-8433-CEEF2C2A7A13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

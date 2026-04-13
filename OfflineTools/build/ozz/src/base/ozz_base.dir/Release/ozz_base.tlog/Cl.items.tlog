@@ -1,0 +1,12 @@
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\memory\allocator.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\allocator.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\platform.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\platform.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\log.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\log.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\containers\string_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\string_archive.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\encode\group_varint.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\group_varint.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\archive.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\io\stream.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\stream.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\box.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\box.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\simd_math.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\math_archive.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\soa_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\soa_math_archive.obj
+C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\ozz-animation-0.16.0\src\base\maths\simd_math_archive.cc;C:\Users\ftp\Desktop\GE\spt3d\OfflineTools\build\ozz\src\base\ozz_base.dir\Release\simd_math_archive.obj

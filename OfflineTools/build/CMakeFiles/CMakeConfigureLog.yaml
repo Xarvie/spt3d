@@ -1,0 +1,2594 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+      生成启动时间为 2026/3/31 8:35:32。
+      
+      节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+        正在创建目录“Debug\\CompilerIdC.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        正在对“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”执行 Touch 任务。
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:05.63
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/4.2.3/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.com"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link"
+      - "C:/env/lld-link.com"
+      - "C:/env/lld-link.exe"
+      - "C:/env/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link"
+      - "C:/Pro/lld-link.com"
+      - "C:/Pro/lld-link.exe"
+      - "C:/Pro/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link"
+      - "C:/Program Files/Erlang OTP/bin/lld-link.com"
+      - "C:/Program Files/Erlang OTP/bin/lld-link.exe"
+      - "C:/Program Files/Erlang OTP/bin/lld-link"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.com"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseGit/bin/lld-link"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/ftp/.dotnet/tools/lld-link.com"
+      - "C:/Users/ftp/.dotnet/tools/lld-link.exe"
+      - "C:/Users/ftp/.dotnet/tools/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/mt"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/mt.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/mt.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/mt"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/mt.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/mt.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/mt"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/mt.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/mt.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/mt"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/mt.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/mt"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/mt.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/mt"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/TortoiseSVN/bin/mt.com"
+      - "C:/Program Files/TortoiseSVN/bin/mt.exe"
+      - "C:/Program Files/TortoiseSVN/bin/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/mt.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/mt.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/mt"
+      - "C:/env/mt.com"
+      - "C:/env/mt.exe"
+      - "C:/env/mt"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/mt.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/mt.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/mt"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/mt.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/mt.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/mt"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/mt.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/mt.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/mt"
+      - "C:/Pro/mt.com"
+      - "C:/Pro/mt.exe"
+      - "C:/Pro/mt"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/mt.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/mt.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/mt"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/mt.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/mt.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/mt"
+      - "C:/Program Files/Erlang OTP/bin/mt.com"
+      - "C:/Program Files/Erlang OTP/bin/mt.exe"
+      - "C:/Program Files/Erlang OTP/bin/mt"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/mt.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/mt.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/mt"
+      - "C:/Program Files/TortoiseGit/bin/mt.com"
+      - "C:/Program Files/TortoiseGit/bin/mt.exe"
+      - "C:/Program Files/TortoiseGit/bin/mt"
+      - "C:/Program Files/AMD/AMDuProf/bin/mt.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/mt.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/mt.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/mt.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/mt"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/ftp/.dotnet/tools/mt.com"
+      - "C:/Users/ftp/.dotnet/tools/mt.exe"
+      - "C:/Users/ftp/.dotnet/tools/mt"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/mt.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/mt"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/mt"
+      - "C:/Users/ftp/AppData/Roaming/npm/mt.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+      生成启动时间为 2026/3/31 8:35:38。
+      
+      节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+        正在创建目录“Debug\\CompilerIdCXX.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        正在对“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”执行 Touch 任务。
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:04.99
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/4.2.3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/lld-link"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/lld-link"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/lld-link"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.com"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/lld-link"
+      - "C:/env/lld-link.com"
+      - "C:/env/lld-link.exe"
+      - "C:/env/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/lld-link"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/lld-link"
+      - "C:/Pro/lld-link.com"
+      - "C:/Pro/lld-link.exe"
+      - "C:/Pro/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/lld-link"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/lld-link"
+      - "C:/Program Files/Erlang OTP/bin/lld-link.com"
+      - "C:/Program Files/Erlang OTP/bin/lld-link.exe"
+      - "C:/Program Files/Erlang OTP/bin/lld-link"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/lld-link"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.com"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseGit/bin/lld-link"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/ftp/.dotnet/tools/lld-link.com"
+      - "C:/Users/ftp/.dotnet/tools/lld-link.exe"
+      - "C:/Users/ftp/.dotnet/tools/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/lld-link"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files/OfflineTools/bin/"
+      - "C:/Program Files/OfflineTools/sbin/"
+      - "C:/Program Files/OfflineTools/"
+    searched_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/rc.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/rc.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/rc"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/rc.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/rc.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/rc"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/rc.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/rc.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/rc"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/rc.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/rc"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/rc.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/rc"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/TortoiseSVN/bin/rc.com"
+      - "C:/Program Files/TortoiseSVN/bin/rc.exe"
+      - "C:/Program Files/TortoiseSVN/bin/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/rc.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/rc.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/rc"
+      - "C:/env/rc.com"
+      - "C:/env/rc.exe"
+      - "C:/env/rc"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/rc.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/rc.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/rc"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/rc.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/rc.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/rc"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/rc.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/rc.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/rc"
+      - "C:/Pro/rc.com"
+      - "C:/Pro/rc.exe"
+      - "C:/Pro/rc"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/rc.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/rc.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/rc"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/rc.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/rc.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/rc"
+      - "C:/Program Files/Erlang OTP/bin/rc.com"
+      - "C:/Program Files/Erlang OTP/bin/rc.exe"
+      - "C:/Program Files/Erlang OTP/bin/rc"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/rc.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/rc.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/rc"
+      - "C:/Program Files/TortoiseGit/bin/rc.com"
+      - "C:/Program Files/TortoiseGit/bin/rc.exe"
+      - "C:/Program Files/TortoiseGit/bin/rc"
+      - "C:/Program Files/AMD/AMDuProf/bin/rc.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/rc.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/rc.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/rc.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/rc"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/ftp/.dotnet/tools/rc.com"
+      - "C:/Users/ftp/.dotnet/tools/rc.exe"
+      - "C:/Users/ftp/.dotnet/tools/rc"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/rc.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/rc"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/rc"
+      - "C:/Users/ftp/AppData/Roaming/npm/rc.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files/OfflineTools/bin/rc.com"
+      - "C:/Program Files/OfflineTools/bin/rc.exe"
+      - "C:/Program Files/OfflineTools/bin/rc"
+      - "C:/Program Files/OfflineTools/sbin/rc.com"
+      - "C:/Program Files/OfflineTools/sbin/rc.exe"
+      - "C:/Program Files/OfflineTools/sbin/rc"
+      - "C:/Program Files/OfflineTools/rc.com"
+      - "C:/Program Files/OfflineTools/rc.exe"
+      - "C:/Program Files/OfflineTools/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/OfflineTools"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files/OfflineTools"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-iznyhx"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-iznyhx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-iznyhx'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a1481.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:35:45。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iznyhx\\cmTC_a1481.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iznyhx\\Debug\\”。
+          正在创建目录“cmTC_a1481.dir\\Debug\\cmTC_a1481.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_a1481.dir\\Debug\\cmTC_a1481.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_a1481.dir\\Debug\\cmTC_a1481.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a1481.dir\\Debug\\\\" /Fd"cmTC_a1481.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a1481.dir\\Debug\\\\" /Fd"cmTC_a1481.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iznyhx\\Debug\\cmTC_a1481.exe" /INCREMENTAL /ILK:"cmTC_a1481.dir\\Debug\\cmTC_a1481.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-iznyhx/Debug/cmTC_a1481.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-iznyhx/Debug/cmTC_a1481.lib" /MACHINE:X64  /machine:x64 cmTC_a1481.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_a1481.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iznyhx\\Debug\\cmTC_a1481.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_a1481.dir\\Debug\\cmTC_a1481.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_a1481.dir\\Debug\\cmTC_a1481.tlog\\cmTC_a1481.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iznyhx\\cmTC_a1481.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:05.37
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.43.34808.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-14zs4r"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-14zs4r"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-14zs4r'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_aea37.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:36:05。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zs4r\\cmTC_aea37.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zs4r\\Debug\\”。
+          正在创建目录“cmTC_aea37.dir\\Debug\\cmTC_aea37.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_aea37.dir\\Debug\\cmTC_aea37.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_aea37.dir\\Debug\\cmTC_aea37.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_aea37.dir\\Debug\\\\" /Fd"cmTC_aea37.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_aea37.dir\\Debug\\\\" /Fd"cmTC_aea37.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zs4r\\Debug\\cmTC_aea37.exe" /INCREMENTAL /ILK:"cmTC_aea37.dir\\Debug\\cmTC_aea37.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-14zs4r/Debug/cmTC_aea37.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-14zs4r/Debug/cmTC_aea37.lib" /MACHINE:X64  /machine:x64 cmTC_aea37.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_aea37.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zs4r\\Debug\\cmTC_aea37.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_aea37.dir\\Debug\\cmTC_aea37.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_aea37.dir\\Debug\\cmTC_aea37.tlog\\cmTC_aea37.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zs4r\\cmTC_aea37.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:05.64
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.43.34808.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "assimp-6.0.4/CMakeLists.txt:88 (find_program)"
+    mode: "program"
+    variable: "CCACHE_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ccache"
+    candidate_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files/OfflineTools/bin/"
+      - "C:/Program Files/OfflineTools/sbin/"
+      - "C:/Program Files/OfflineTools/"
+    searched_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/ccache.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/ccache.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/ccache"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/ccache.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/ccache.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/ccache"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/ccache.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/ccache.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/ccache"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/ccache"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/ccache"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/ccache.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/ccache.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/ccache"
+      - "C:/Windows/System32/ccache.com"
+      - "C:/Windows/System32/ccache.exe"
+      - "C:/Windows/System32/ccache"
+      - "C:/Windows/ccache.com"
+      - "C:/Windows/ccache.exe"
+      - "C:/Windows/ccache"
+      - "C:/Windows/System32/wbem/ccache.com"
+      - "C:/Windows/System32/wbem/ccache.exe"
+      - "C:/Windows/System32/wbem/ccache"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ccache.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ccache.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ccache"
+      - "C:/Windows/System32/OpenSSH/ccache.com"
+      - "C:/Windows/System32/OpenSSH/ccache.exe"
+      - "C:/Windows/System32/OpenSSH/ccache"
+      - "C:/Program Files/dotnet/ccache.com"
+      - "C:/Program Files/dotnet/ccache.exe"
+      - "C:/Program Files/dotnet/ccache"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/ccache.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/ccache.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/ccache"
+      - "C:/Program Files/TortoiseSVN/bin/ccache.com"
+      - "C:/Program Files/TortoiseSVN/bin/ccache.exe"
+      - "C:/Program Files/TortoiseSVN/bin/ccache"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/ccache.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/ccache.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/ccache"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ccache.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ccache.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ccache"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/ccache.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/ccache.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/ccache"
+      - "C:/env/ccache.com"
+      - "C:/env/ccache.exe"
+      - "C:/env/ccache"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/ccache.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/ccache.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/ccache"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/ccache.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/ccache.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/ccache"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/ccache.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/ccache.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/ccache"
+      - "C:/Pro/ccache.com"
+      - "C:/Pro/ccache.exe"
+      - "C:/Pro/ccache"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/ccache.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/ccache.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/ccache"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/ccache.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/ccache.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/ccache"
+      - "C:/Program Files/Erlang OTP/bin/ccache.com"
+      - "C:/Program Files/Erlang OTP/bin/ccache.exe"
+      - "C:/Program Files/Erlang OTP/bin/ccache"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/ccache.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/ccache.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/ccache"
+      - "C:/Program Files/TortoiseGit/bin/ccache.com"
+      - "C:/Program Files/TortoiseGit/bin/ccache.exe"
+      - "C:/Program Files/TortoiseGit/bin/ccache"
+      - "C:/Program Files/AMD/AMDuProf/bin/ccache.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/ccache.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/ccache"
+      - "C:/Program Files/Git/cmd/ccache.com"
+      - "C:/Program Files/Git/cmd/ccache.exe"
+      - "C:/Program Files/Git/cmd/ccache"
+      - "C:/Program Files/CMake/bin/ccache.com"
+      - "C:/Program Files/CMake/bin/ccache.exe"
+      - "C:/Program Files/CMake/bin/ccache"
+      - "C:/Program Files/nodejs/ccache.com"
+      - "C:/Program Files/nodejs/ccache.exe"
+      - "C:/Program Files/nodejs/ccache"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/ccache.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/ccache.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/ccache"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/ccache"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/ccache"
+      - "C:/Users/ftp/.dotnet/tools/ccache.com"
+      - "C:/Users/ftp/.dotnet/tools/ccache.exe"
+      - "C:/Users/ftp/.dotnet/tools/ccache"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/ccache"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/ccache"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/ccache.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/ccache.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/ccache"
+      - "C:/Users/ftp/AppData/Roaming/npm/ccache.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/ccache.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/ccache"
+      - "C:/Program Files/bin/ccache.com"
+      - "C:/Program Files/bin/ccache.exe"
+      - "C:/Program Files/bin/ccache"
+      - "C:/Program Files/sbin/ccache.com"
+      - "C:/Program Files/sbin/ccache.exe"
+      - "C:/Program Files/sbin/ccache"
+      - "C:/Program Files/ccache.com"
+      - "C:/Program Files/ccache.exe"
+      - "C:/Program Files/ccache"
+      - "C:/Program Files (x86)/bin/ccache.com"
+      - "C:/Program Files (x86)/bin/ccache.exe"
+      - "C:/Program Files (x86)/bin/ccache"
+      - "C:/Program Files (x86)/sbin/ccache.com"
+      - "C:/Program Files (x86)/sbin/ccache.exe"
+      - "C:/Program Files (x86)/sbin/ccache"
+      - "C:/Program Files (x86)/ccache.com"
+      - "C:/Program Files (x86)/ccache.exe"
+      - "C:/Program Files (x86)/ccache"
+      - "C:/Program Files/CMake/bin/ccache.com"
+      - "C:/Program Files/CMake/bin/ccache.exe"
+      - "C:/Program Files/CMake/bin/ccache"
+      - "C:/Program Files/CMake/sbin/ccache.com"
+      - "C:/Program Files/CMake/sbin/ccache.exe"
+      - "C:/Program Files/CMake/sbin/ccache"
+      - "C:/Program Files/CMake/ccache.com"
+      - "C:/Program Files/CMake/ccache.exe"
+      - "C:/Program Files/CMake/ccache"
+      - "C:/Program Files/OfflineTools/bin/ccache.com"
+      - "C:/Program Files/OfflineTools/bin/ccache.exe"
+      - "C:/Program Files/OfflineTools/bin/ccache"
+      - "C:/Program Files/OfflineTools/sbin/ccache.com"
+      - "C:/Program Files/OfflineTools/sbin/ccache.exe"
+      - "C:/Program Files/OfflineTools/sbin/ccache"
+      - "C:/Program Files/OfflineTools/ccache.com"
+      - "C:/Program Files/OfflineTools/ccache.exe"
+      - "C:/Program Files/OfflineTools/ccache"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/OfflineTools"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files/OfflineTools"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:35 (check_include_file)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-lugmw1"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-lugmw1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-lugmw1'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e4d75.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:36:24。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\cmTC_e4d75.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\Debug\\”。
+          正在创建目录“cmTC_e4d75.dir\\Debug\\cmTC_e4d75.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_e4d75.dir\\Debug\\cmTC_e4d75.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_e4d75.dir\\Debug\\cmTC_e4d75.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e4d75.dir\\Debug\\\\" /Fd"cmTC_e4d75.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\CheckIncludeFile.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e4d75.dir\\Debug\\\\" /Fd"cmTC_e4d75.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\Debug\\cmTC_e4d75.exe" /INCREMENTAL /ILK:"cmTC_e4d75.dir\\Debug\\cmTC_e4d75.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-lugmw1/Debug/cmTC_e4d75.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-lugmw1/Debug/cmTC_e4d75.lib" /MACHINE:X64  /machine:x64 cmTC_e4d75.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_e4d75.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\Debug\\cmTC_e4d75.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_e4d75.dir\\Debug\\cmTC_e4d75.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_e4d75.dir\\Debug\\cmTC_e4d75.tlog\\cmTC_e4d75.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lugmw1\\cmTC_e4d75.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:05.18
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:36 (check_include_file)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-ofy1dk"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-ofy1dk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-ofy1dk'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_22eb7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:36:41。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\cmTC_22eb7.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\Debug\\”。
+          正在创建目录“cmTC_22eb7.dir\\Debug\\cmTC_22eb7.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_22eb7.dir\\Debug\\cmTC_22eb7.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_22eb7.dir\\Debug\\cmTC_22eb7.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_22eb7.dir\\Debug\\\\" /Fd"cmTC_22eb7.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\CheckIncludeFile.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_22eb7.dir\\Debug\\\\" /Fd"cmTC_22eb7.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\Debug\\cmTC_22eb7.exe" /INCREMENTAL /ILK:"cmTC_22eb7.dir\\Debug\\cmTC_22eb7.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-ofy1dk/Debug/cmTC_22eb7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-ofy1dk/Debug/cmTC_22eb7.lib" /MACHINE:X64  /machine:x64 cmTC_22eb7.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_22eb7.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\Debug\\cmTC_22eb7.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_22eb7.dir\\Debug\\cmTC_22eb7.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_22eb7.dir\\Debug\\cmTC_22eb7.tlog\\cmTC_22eb7.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ofy1dk\\cmTC_22eb7.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:05.47
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:37 (check_include_file)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-xvdbhq"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-xvdbhq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-xvdbhq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_754e0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:37:00。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\cmTC_754e0.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\Debug\\”。
+          正在创建目录“cmTC_754e0.dir\\Debug\\cmTC_754e0.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_754e0.dir\\Debug\\cmTC_754e0.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_754e0.dir\\Debug\\cmTC_754e0.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_754e0.dir\\Debug\\\\" /Fd"cmTC_754e0.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\CheckIncludeFile.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_754e0.dir\\Debug\\\\" /Fd"cmTC_754e0.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\Debug\\cmTC_754e0.exe" /INCREMENTAL /ILK:"cmTC_754e0.dir\\Debug\\cmTC_754e0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-xvdbhq/Debug/cmTC_754e0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-xvdbhq/Debug/cmTC_754e0.lib" /MACHINE:X64  /machine:x64 cmTC_754e0.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_754e0.vcxproj -> C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\Debug\\cmTC_754e0.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_754e0.dir\\Debug\\cmTC_754e0.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_754e0.dir\\Debug\\cmTC_754e0.tlog\\cmTC_754e0.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xvdbhq\\cmTC_754e0.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:04.71
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:55 (check_type_size)"
+    checks:
+      - "Check size of off64_t"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-b13020"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-b13020"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "HAVE_OFF64_T"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-b13020'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_dfb29.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:37:16。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\Debug\\”。
+          正在创建目录“cmTC_dfb29.dir\\Debug\\cmTC_dfb29.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_dfb29.dir\\Debug\\cmTC_dfb29.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_dfb29.dir\\Debug\\cmTC_dfb29.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _LARGEFILE64_SOURCE=1 /D HAVE_SYS_TYPES_H /D HAVE_STDINT_H /D HAVE_STDDEF_H /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_dfb29.dir\\Debug\\\\" /Fd"cmTC_dfb29.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _LARGEFILE64_SOURCE=1 /D HAVE_SYS_TYPES_H /D HAVE_STDINT_H /D HAVE_STDDEF_H /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_dfb29.dir\\Debug\\\\" /Fd"cmTC_dfb29.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c"
+          OFF64_T.c
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(29,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(30,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(31,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(32,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(33,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(29,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(30,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(31,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(32,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\OFF64_T.c(33,12): error C2065: “off64_t”: 未声明的标识符 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b13020\\cmTC_dfb29.vcxproj]
+        
+            0 个警告
+            5 个错误
+        
+        已用时间 00:00:02.03
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:64 (check_function_exists)"
+    checks:
+      - "Looking for fseeko"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-rqod4v"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-rqod4v"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "HAVE_FSEEKO"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-rqod4v'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_9ea6b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:37:28。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\Debug\\”。
+          正在创建目录“cmTC_9ea6b.dir\\Debug\\cmTC_9ea6b.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_9ea6b.dir\\Debug\\cmTC_9ea6b.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_9ea6b.dir\\Debug\\cmTC_9ea6b.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=fseeko /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_9ea6b.dir\\Debug\\\\" /Fd"cmTC_9ea6b.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\CheckFunctionExists.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=fseeko /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_9ea6b.dir\\Debug\\\\" /Fd"cmTC_9ea6b.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\Debug\\cmTC_9ea6b.exe" /INCREMENTAL /ILK:"cmTC_9ea6b.dir\\Debug\\cmTC_9ea6b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-rqod4v/Debug/cmTC_9ea6b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-rqod4v/Debug/cmTC_9ea6b.lib" /MACHINE:X64  /machine:x64 cmTC_9ea6b.dir\\Debug\\CheckFunctionExists.obj
+        CheckFunctionExists.obj : error LNK2019: 无法解析的外部符号 fseeko，函数 main 中引用了该符号 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj]
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\Debug\\cmTC_9ea6b.exe : fatal error LNK1120: 1 个无法解析的外部命令 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj]
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj”(默认目标) (1) ->
+        (Link 目标) -> 
+          CheckFunctionExists.obj : error LNK2019: 无法解析的外部符号 fseeko，函数 main 中引用了该符号 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj]
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\Debug\\cmTC_9ea6b.exe : fatal error LNK1120: 1 个无法解析的外部命令 [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rqod4v\\cmTC_9ea6b.vcxproj]
+        
+            0 个警告
+            2 个错误
+        
+        已用时间 00:00:03.38
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "assimp-6.0.4/contrib/zlib/CMakeLists.txt:72 (check_include_file)"
+    checks:
+      - "Looking for unistd.h"
+    directories:
+      source: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-92ao2d"
+      binary: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-92ao2d"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/assimp-6.0.4/cmake-modules"
+    buildResult:
+      variable: "Z_HAVE_UNISTD_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/CMakeFiles/CMakeScratch/TryCompile-92ao2d'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_409fb.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.13.9+e0f243f1e
+        生成启动时间为 2026/3/31 8:37:46。
+        
+        节点 1 上的项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\cmTC_409fb.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\Debug\\”。
+          正在创建目录“cmTC_409fb.dir\\Debug\\cmTC_409fb.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_409fb.dir\\Debug\\cmTC_409fb.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_409fb.dir\\Debug\\cmTC_409fb.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_409fb.dir\\Debug\\\\" /Fd"cmTC_409fb.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\CheckIncludeFile.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.43.34808 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_409fb.dir\\Debug\\\\" /Fd"cmTC_409fb.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\CheckIncludeFile.c(1,10): error C1083: 无法打开包括文件: “unistd.h”: No such file or directory [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\cmTC_409fb.vcxproj]
+        已完成生成项目“C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\cmTC_409fb.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\cmTC_409fb.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\CheckIncludeFile.c(1,10): error C1083: 无法打开包括文件: “unistd.h”: No such file or directory [C:\\Users\\ftp\\Desktop\\GE\\spt3d\\OfflineTools\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92ao2d\\cmTC_409fb.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:01.85
+        
+      exitCode: 1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "ozz-animation-0.16.0/build-utils/cmake/clang_format.cmake:4 (find_program)"
+      - "ozz-animation-0.16.0/CMakeLists.txt:43 (include)"
+    mode: "program"
+    variable: "CLANG_FORMAT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-format"
+    candidate_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/"
+      - "C:/env/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/"
+      - "C:/Pro/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/"
+      - "C:/Program Files/Erlang OTP/bin/"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files/AMD/AMDuProf/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ftp/.dotnet/tools/"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/ftp/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files/OfflineTools/bin/"
+      - "C:/Program Files/OfflineTools/sbin/"
+      - "C:/Program Files/OfflineTools/"
+    searched_directories:
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/clang-format.com"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/clang-format.exe"
+      - "C:/Users/ftp/.trae-cn/tools/trae-gopls/current/clang-format"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/clang-format.com"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/clang-format.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/workspaces/bf7a4ef3/versions/node/current/clang-format"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/clang-format.com"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/clang-format.exe"
+      - "C:/Users/ftp/.trae-cn/sdks/versions/node/current/clang-format"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/clang-format"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Python313/Scripts/clang-format"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/clang-format.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/clang-format.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/clang-format"
+      - "C:/Windows/System32/clang-format.com"
+      - "C:/Windows/System32/clang-format.exe"
+      - "C:/Windows/System32/clang-format"
+      - "C:/Windows/clang-format.com"
+      - "C:/Windows/clang-format.exe"
+      - "C:/Windows/clang-format"
+      - "C:/Windows/System32/wbem/clang-format.com"
+      - "C:/Windows/System32/wbem/clang-format.exe"
+      - "C:/Windows/System32/wbem/clang-format"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang-format.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang-format.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang-format"
+      - "C:/Windows/System32/OpenSSH/clang-format.com"
+      - "C:/Windows/System32/OpenSSH/clang-format.exe"
+      - "C:/Windows/System32/OpenSSH/clang-format"
+      - "C:/Program Files/dotnet/clang-format.com"
+      - "C:/Program Files/dotnet/clang-format.exe"
+      - "C:/Program Files/dotnet/clang-format"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/clang-format.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/clang-format.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/clang-format"
+      - "C:/Program Files/TortoiseSVN/bin/clang-format.com"
+      - "C:/Program Files/TortoiseSVN/bin/clang-format.exe"
+      - "C:/Program Files/TortoiseSVN/bin/clang-format"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/clang-format.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/clang-format.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/clang-format"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/clang-format.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/clang-format.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/clang-format"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/clang-format.com"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/clang-format.exe"
+      - "C:/Program Files/MySQL/MySQL Server 5.7/bin/clang-format"
+      - "C:/env/clang-format.com"
+      - "C:/env/clang-format.exe"
+      - "C:/env/clang-format"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/clang-format.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/clang-format.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/clang64/bin/clang-format"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/clang-format.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/clang-format.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/XC:/msys64/usr/bin/clang-format"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/clang-format.com"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/clang-format.exe"
+      - "C:/Program Files (x86)/Tencent/\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177/dll/clang-format"
+      - "C:/Pro/clang-format.com"
+      - "C:/Pro/clang-format.exe"
+      - "C:/Pro/clang-format"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/clang-format.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/clang-format.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/ram Fi/clang-format"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/clang-format.com"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/clang-format.exe"
+      - "C:/Users/ftp/Desktop/GE/spt3d/OfflineTools/build/es/CMake/bin/clang-format"
+      - "C:/Program Files/Erlang OTP/bin/clang-format.com"
+      - "C:/Program Files/Erlang OTP/bin/clang-format.exe"
+      - "C:/Program Files/Erlang OTP/bin/clang-format"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/clang-format.com"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/clang-format.exe"
+      - "C:/Program Files (x86)/NetSarang/Xshell 8/clang-format"
+      - "C:/Program Files/TortoiseGit/bin/clang-format.com"
+      - "C:/Program Files/TortoiseGit/bin/clang-format.exe"
+      - "C:/Program Files/TortoiseGit/bin/clang-format"
+      - "C:/Program Files/AMD/AMDuProf/bin/clang-format.com"
+      - "C:/Program Files/AMD/AMDuProf/bin/clang-format.exe"
+      - "C:/Program Files/AMD/AMDuProf/bin/clang-format"
+      - "C:/Program Files/Git/cmd/clang-format.com"
+      - "C:/Program Files/Git/cmd/clang-format.exe"
+      - "C:/Program Files/Git/cmd/clang-format"
+      - "C:/Program Files/CMake/bin/clang-format.com"
+      - "C:/Program Files/CMake/bin/clang-format.exe"
+      - "C:/Program Files/CMake/bin/clang-format"
+      - "C:/Program Files/nodejs/clang-format.com"
+      - "C:/Program Files/nodejs/clang-format.exe"
+      - "C:/Program Files/nodejs/clang-format"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/clang-format.com"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/clang-format.exe"
+      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/clang-format"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Python/Launcher/clang-format"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WindowsApps/clang-format"
+      - "C:/Users/ftp/.dotnet/tools/clang-format.com"
+      - "C:/Users/ftp/.dotnet/tools/clang-format.exe"
+      - "C:/Users/ftp/.dotnet/tools/clang-format"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Microsoft VS Code/bin/clang-format"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Programs/Lingma/bin/clang-format"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/clang-format.com"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/clang-format.exe"
+      - "C:/Users/ftp/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/clang-format"
+      - "C:/Users/ftp/AppData/Roaming/npm/clang-format.com"
+      - "C:/Users/ftp/AppData/Roaming/npm/clang-format.exe"
+      - "C:/Users/ftp/AppData/Roaming/npm/clang-format"
+      - "C:/Program Files/bin/clang-format.com"
+      - "C:/Program Files/bin/clang-format.exe"
+      - "C:/Program Files/bin/clang-format"
+      - "C:/Program Files/sbin/clang-format.com"
+      - "C:/Program Files/sbin/clang-format.exe"
+      - "C:/Program Files/sbin/clang-format"
+      - "C:/Program Files/clang-format.com"
+      - "C:/Program Files/clang-format.exe"
+      - "C:/Program Files/clang-format"
+      - "C:/Program Files (x86)/bin/clang-format.com"
+      - "C:/Program Files (x86)/bin/clang-format.exe"
+      - "C:/Program Files (x86)/bin/clang-format"
+      - "C:/Program Files (x86)/sbin/clang-format.com"
+      - "C:/Program Files (x86)/sbin/clang-format.exe"
+      - "C:/Program Files (x86)/sbin/clang-format"
+      - "C:/Program Files (x86)/clang-format.com"
+      - "C:/Program Files (x86)/clang-format.exe"
+      - "C:/Program Files (x86)/clang-format"
+      - "C:/Program Files/CMake/bin/clang-format.com"
+      - "C:/Program Files/CMake/bin/clang-format.exe"
+      - "C:/Program Files/CMake/bin/clang-format"
+      - "C:/Program Files/CMake/sbin/clang-format.com"
+      - "C:/Program Files/CMake/sbin/clang-format.exe"
+      - "C:/Program Files/CMake/sbin/clang-format"
+      - "C:/Program Files/CMake/clang-format.com"
+      - "C:/Program Files/CMake/clang-format.exe"
+      - "C:/Program Files/CMake/clang-format"
+      - "C:/Program Files/OfflineTools/bin/clang-format.com"
+      - "C:/Program Files/OfflineTools/bin/clang-format.exe"
+      - "C:/Program Files/OfflineTools/bin/clang-format"
+      - "C:/Program Files/OfflineTools/sbin/clang-format.com"
+      - "C:/Program Files/OfflineTools/sbin/clang-format.exe"
+      - "C:/Program Files/OfflineTools/sbin/clang-format"
+      - "C:/Program Files/OfflineTools/clang-format.com"
+      - "C:/Program Files/OfflineTools/clang-format.exe"
+      - "C:/Program Files/OfflineTools/clang-format"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\workspaces\\\\bf7a4ef3\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ftp\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\workspaces\\bf7a4ef3\\versions\\node\\current"
+        - "c:\\Users\\ftp\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin"
+        - "C:\\env"
+        - "XC:\\msys64\\clang64\\bin"
+        - "XC:\\msys64\\usr\\bin"
+        - "C:\\Program Files (x86)\\Tencent\\\u5fae\u4fe1web\u5f00\u53d1\u8005\u5de5\u5177\\dll"
+        - "C:\\Pro"
+        - "ram Fi"
+        - "es\\CMake\\bin"
+        - "C:\\Program Files\\Erlang OTP\\bin"
+        - "C:\\Program Files (x86)\\NetSarang\\Xshell 8\\"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files\\AMD\\AMDuProf\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ftp\\.dotnet\\tools"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Programs\\Lingma\\bin"
+        - "C:\\Users\\ftp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\ftp\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/OfflineTools"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files/OfflineTools"
+...
